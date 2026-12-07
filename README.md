@@ -4,7 +4,7 @@
 
 ## 经营分析与客户运营
 
-**销售额为什么反弹？｜零售经营分析与 Power BI 看板**  
+**零售经营分析与 Power BI 看板｜销售额为什么反弹？**  
 2020 年 5 月，标价销售额环比增长 303%，订单从 80 笔回升到 455 笔，客单价却下降了 29%。与上年同月相比，标价销售额仍低 45%。用 SQL 拆解订单量、客单价和渠道贡献，在四页 Power BI 看板中展示销售趋势、品类贡献和客户分层。  
 [看四页报表截图](https://github.com/A-ace6/retail-sales-bi/blob/main/docs/dashboard.md) · [下载 Power BI 报表](https://github.com/A-ace6/retail-sales-bi/raw/refs/heads/main/powerbi/Retail.pbix) · [项目代码与分析](https://github.com/A-ace6/retail-sales-bi)
 
